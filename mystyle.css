@@ -1,0 +1,23 @@
+@charset "utf-8";
+.container .row .col-xxl-6.banl {
+    background-color: #0b2d72;
+}
+.col-xxl-6.banl.p-5 .text-center .btn.btn-light {
+    background-color: #F6E7BC;
+    font-weight: bold;
+}
+.row .col-md-12.mnc.p-5 .text-center.ch {
+    color: #0059AC;
+}
+.container.bgport {
+    background-color: #F6E7BC;
+}
+.row .col-xxl-12 .text-center.porth {
+    color: #0B2D72;
+}
+.row .col-xxl-12.text-center .btn.btn-dark {
+    background-color: #0058AB;
+}
+.container.pt-4.pb-2.ftr {
+    background-color: #0B2D72;
+}
